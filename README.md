@@ -1,11 +1,39 @@
-<div align="center">
+# Clearpane
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A calm, glassmorphism single-page to-do list built with React, TypeScript, and Vite.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Add tasks** using the input field, the **Add** button, or the `Enter` key
+- **Edit tasks inline** by double-clicking a task or clicking the edit button (`Enter` saves, `Escape` cancels)
+- **Delete tasks** individually or clear completed tasks, with a quick **Undo** option
+- **Mark tasks complete or incomplete** with clear visual styling and completion tracking
+- **Filter tasks** across All, Active, and Completed views with a remaining-task count
+- **Local persistence** via `localStorage` so tasks survive page reloads
+- **Responsive and accessible UI** designed for mobile and desktop with semantic labels, live announcements, and keyboard-friendly controls
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Local Development
 
-</div>
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Build
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).

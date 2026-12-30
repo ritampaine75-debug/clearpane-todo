@@ -1,0 +1,6 @@
+{
+  "name": "Clearpane",
+  "description": "A calm, glassmorphism single-page to-do list with inline editing, completion tracking, and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
